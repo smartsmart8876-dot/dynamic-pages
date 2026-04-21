@@ -1,0 +1,2 @@
+# dynamic-pages
+Privacy terms
